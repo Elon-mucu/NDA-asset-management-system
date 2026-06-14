@@ -1,0 +1,19 @@
+# Database backups
+/backups/*.sql
+
+# Composer dependencies (they can run composer install)
+/vendor/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Email settings (sensitive)
+/includes/email_config.local.php
